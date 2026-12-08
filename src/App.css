@@ -157,11 +157,10 @@ p {
 	position: sticky;
 	top: 0;
 	text-align: center;
-	z-index: 10;
 	padding-top: 0.8rem;
 }
 .search-row {
-	margin: 1rem auto 0;
+	margin: 0 auto;
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
@@ -347,7 +346,6 @@ p {
 	box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.85);
 }
 .rarity-labels {
-	gap: 0.1em;
 	margin-block-start: -50px;
 	position: absolute;
 }
@@ -399,9 +397,6 @@ p {
 		rgba(10, 12, 18, 0.95)
 	);
 	background: #0c1118;
-	/* border: 1px solid rgba(255, 255, 255, 0.1); */
-	border-radius: 1rem;
-	/* overflow: hidden; */
 	cursor: pointer;
 	transition:
 		transform 0.2s ease,
@@ -423,12 +418,11 @@ p {
 	position: absolute;
 	inset: -2px;
 	container-type: inline-size;
-	border: 3px solid transparent;
+	border: 2px solid transparent;
 	mask:
 		linear-gradient(#fff 0 0) padding-box,
 		linear-gradient(#fff 0 0) border-box;
 	mask-composite: exclude;
-	border-radius: inherit;
 	z-index: 1;
 }
 
@@ -482,7 +476,6 @@ p {
 .progressive-image {
 	position: relative;
 	width: 100%;
-	overflow: hidden;
 	display: flex;
 	align-items: center;
 	background: linear-gradient(
@@ -490,14 +483,12 @@ p {
 		var(--bg) -30%,
 		rgba(10, 12, 18, 0.55) 80%
 	);
-	border-radius: 1rem 1rem 0 0;
 	overflow: hidden;
 }
 
 .progressive-image__placeholder {
 	position: absolute;
 	inset: 0;
-	border-radius: inherit;
 	background: linear-gradient(
 		120deg,
 		rgba(255, 255, 255, 0.05),
@@ -622,7 +613,7 @@ p {
 	border: 1px solid rgba(255, 255, 255, 0.08);
 	border-radius: 1rem;
 	width: min(560px, 100%);
-	max-height: 90vh;
+	max-height: 80vh;
 	overflow: auto;
 	padding: 1.5rem;
 	align-items: start;

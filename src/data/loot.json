@@ -7,11 +7,7 @@
     "parts": [
       {
         "quantity": 4,
-        "name": "Metal Parts"
-      },
-      {
-        "quantity": 6,
-        "name": "Wires"
+        "name": "Metal Parts 6× Wires"
       }
     ],
     "category": "Quick Use",
@@ -29,11 +25,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Plastic Parts"
+        "name": "Chemicals 1× Plastic Parts"
       }
     ],
     "category": "Quick Use",
@@ -90,11 +82,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Electrical Components 1× Wires"
       }
     ],
     "category": "Refined Material",
@@ -115,11 +103,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Steel Spring"
+        "name": "Mechanical Components 1× Steel Spring"
       }
     ],
     "category": "Refined Material",
@@ -200,11 +184,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Processor"
-      },
-      {
-        "quantity": 6,
-        "name": "Plastic Parts"
+        "name": "Processor 6× Plastic Parts"
       }
     ],
     "category": "Recyclable",
@@ -242,8 +222,8 @@
     "description": "Advanced ARC technology that unlocks common weapon Amplification.",
     "parts": [
       {
-        "quantity": 1,
-        "name": "Cannot be recycled"
+        "quantity": 7,
+        "name": "Amplified Fragments"
       }
     ],
     "category": "Topside Material",
@@ -263,8 +243,8 @@
     "description": "Advanced ARC technology that unlocks uncommon weapon Amplification.",
     "parts": [
       {
-        "quantity": 1,
-        "name": "Cannot be recycled"
+        "quantity": 7,
+        "name": "Amplified Fragments"
       }
     ],
     "category": "Topside Material",
@@ -284,8 +264,8 @@
     "description": "Advanced ARC technology that unlocks rare weapon Amplification.",
     "parts": [
       {
-        "quantity": 1,
-        "name": "Cannot be recycled"
+        "quantity": 7,
+        "name": "Amplified Fragments"
       }
     ],
     "category": "Topside Material",
@@ -305,8 +285,8 @@
     "description": "Advanced ARC technology that unlocks epic weapon Amplification.",
     "parts": [
       {
-        "quantity": 1,
-        "name": "Cannot be recycled"
+        "quantity": 7,
+        "name": "Amplified Fragments"
       }
     ],
     "category": "Topside Material",
@@ -326,8 +306,8 @@
     "description": "Advanced ARC technology that unlocks legendary weapon Amplification.",
     "parts": [
       {
-        "quantity": 1,
-        "name": "Cannot be recycled"
+        "quantity": 7,
+        "name": "Amplified Fragments"
       }
     ],
     "category": "Topside Material",
@@ -354,6 +334,9 @@
     "category": "Topside Material",
     "keepForQuestsWorkshop": [],
     "image": "https://arcraiders.wiki/w/images/e/ec/Amplified_Fragments.png",
+    "canBeFoundIn": [
+      "ARC"
+    ],
     "weight": "0.5",
     "stackSize": "50",
     "localImage": "Amplified_Fragments.png"
@@ -383,11 +366,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Duct Tape"
-      },
-      {
-        "quantity": 1,
-        "name": "Mechanical Components"
+        "name": "Duct Tape 1× Mechanical Components"
       }
     ],
     "category": "Mods",
@@ -404,11 +383,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Duct Tape"
+        "name": "Mod Components 2× Duct Tape"
       }
     ],
     "category": "Mods",
@@ -522,7 +497,7 @@
     "name": "ARC Conductive Coupler",
     "rarity": "Epic",
     "value": 100,
-    "description": "One of three distinct coupler's found in ARC machines, said to combine into a singular conduit.",
+    "description": "One of three distinct couplers found in ARC machines, said to combine into a singular conduit.",
     "parts": [
       {
         "quantity": 1,
@@ -668,8 +643,8 @@
   {
     "name": "ARC Plated Coupler",
     "rarity": "Epic",
-    "value": 0,
-    "description": "One of three distinct coupler's found in ARC Machines, said to combine into a singular conduit.",
+    "value": 100,
+    "description": "One of three distinct couplers found in ARC machines, said to combine into a singular conduit.",
     "parts": [
       {
         "quantity": 1,
@@ -798,11 +773,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "Advanced ARC Powercell"
+        "name": "Advanced Mechanical Components 3× Advanced ARC Powercell"
       }
     ],
     "category": "Recyclable",
@@ -857,12 +828,12 @@
   {
     "name": "Banjo",
     "rarity": "Rare",
-    "value": 0,
+    "value": 1000,
     "description": "A playable banjo used to attract ARC's attention, and impress other Raiders.",
     "parts": [
       {
         "quantity": 1,
-        "name": "Cannot be recycled"
+        "name": "Steel Cable"
       }
     ],
     "category": "Quick Use",
@@ -916,11 +887,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "ARC Alloy"
+        "name": "Advanced Mechanical Components 3× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -981,11 +948,7 @@
     "parts": [
       {
         "quantity": 10,
-        "name": "Metal Parts"
-      },
-      {
-        "quantity": 4,
-        "name": "Canister"
+        "name": "Metal Parts 4× Canister"
       }
     ],
     "category": "Recyclable",
@@ -1006,11 +969,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Rubber Parts"
-      },
-      {
-        "quantity": 4,
-        "name": "Plastic Parts"
+        "name": "Rubber Parts 4× Plastic Parts"
       }
     ],
     "category": "Quick Use",
@@ -1063,11 +1022,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Oil"
-      },
-      {
-        "quantity": 4,
-        "name": "Metal Parts"
+        "name": "Oil 4× Metal Parts"
       }
     ],
     "category": "Quick Use",
@@ -1092,8 +1047,8 @@
     "keepForQuestsWorkshop": [],
     "image": "https://arcraiders.wiki/w/images/0/01/Bloated_Tuna_Can.png",
     "canBeFoundIn": [
-      "Commercial",
-      "Residential"
+      "Residential",
+      "Commercial"
     ],
     "weight": "0.2",
     "stackSize": "15",
@@ -1262,6 +1217,23 @@
     "rarity": "Common",
     "value": 5000,
     "description": "Fires high velocity energy rounds.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Blueprint",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/9/98/Blueprint.png",
+    "weight": "0.0",
+    "localImage": "Blueprint.png"
+  },
+  {
+    "name": "Banjo Blueprint",
+    "rarity": "Common",
+    "value": 5000,
+    "description": "A playable banjo used to attract ARC's attention, and impress other Raiders.",
     "parts": [
       {
         "quantity": 1,
@@ -2727,11 +2699,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "ARC Alloy"
+        "name": "Advanced Mechanical Components 3× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -2775,11 +2743,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Battery"
-      },
-      {
-        "quantity": 6,
-        "name": "Metal Parts"
+        "name": "Battery 6× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -2821,11 +2785,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Wires"
-      },
-      {
-        "quantity": 3,
-        "name": "Sensors"
+        "name": "Wires 3× Sensors"
       }
     ],
     "category": "Recyclable",
@@ -2846,11 +2806,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Battery"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Battery 2× Wires"
       }
     ],
     "category": "Recyclable",
@@ -2889,7 +2845,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Cannot be recycled"
+        "name": "ARC Alloy 1× Explosive Compound"
       }
     ],
     "category": "Recyclable",
@@ -3070,11 +3026,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Wires"
-      },
-      {
-        "quantity": 2,
-        "name": "Plastic Parts"
+        "name": "Wires 2× Plastic Parts"
       }
     ],
     "category": "Topside Material",
@@ -3264,11 +3216,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 3× Rubber Parts"
       }
     ],
     "category": "Augment",
@@ -3285,11 +3233,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Magnet"
+        "name": "Electrical Components 1× Magnet"
       }
     ],
     "category": "Augment",
@@ -3306,11 +3250,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -3327,11 +3267,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -3348,11 +3284,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 2,
-        "name": "Crude Explosives"
+        "name": "ARC Alloy 2× Crude Explosives"
       }
     ],
     "category": "Recyclable",
@@ -3390,11 +3322,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mechanical Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -3411,11 +3339,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Mod Components 2× Wires"
       }
     ],
     "category": "Mods",
@@ -3453,11 +3377,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Oil"
-      },
-      {
-        "quantity": 5,
-        "name": "Chemicals"
+        "name": "Oil 5× Chemicals"
       }
     ],
     "category": "Recyclable",
@@ -3478,11 +3398,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Steel Spring"
-      },
-      {
-        "quantity": 6,
-        "name": "Chemicals"
+        "name": "Steel Spring 6× Chemicals"
       }
     ],
     "category": "Recyclable",
@@ -3503,11 +3419,7 @@
     "parts": [
       {
         "quantity": 14,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 4,
-        "name": "Wires"
+        "name": "Plastic Parts 4× Wires"
       }
     ],
     "category": "Recyclable",
@@ -3528,11 +3440,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Battery"
-      },
-      {
-        "quantity": 3,
-        "name": "Rubber Parts"
+        "name": "Battery 3× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -3553,11 +3461,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 6,
-        "name": "Fabric"
+        "name": "Plastic Parts 6× Fabric"
       }
     ],
     "category": "Quick Use",
@@ -3771,11 +3675,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Wires"
-      },
-      {
-        "quantity": 6,
-        "name": "Metal Parts"
+        "name": "Wires 6× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -3937,6 +3837,29 @@
     "localImage": "Dart_Board.png"
   },
   {
+    "name": "Dead Flowers",
+    "rarity": "Uncommon",
+    "value": 640,
+    "description": "Don't give these to your date.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Trinket",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/5/57/Dead_Flowers.png",
+    "canBeFoundIn": [
+      "Old World",
+      "Residential",
+      "Commercial"
+    ],
+    "weight": "0.5",
+    "stackSize": "5",
+    "localImage": "Dead_Flowers.png"
+  },
+  {
     "name": "Deadline",
     "rarity": "Epic",
     "value": 6000,
@@ -3944,11 +3867,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Circuitry"
-      },
-      {
-        "quantity": 1,
-        "name": "Explosive Compound"
+        "name": "ARC Circuitry 1× Explosive Compound"
       }
     ],
     "category": "Quick Use",
@@ -3966,11 +3885,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Moss"
-      },
-      {
-        "quantity": 1,
-        "name": "Plastic Parts"
+        "name": "Moss 1× Plastic Parts"
       }
     ],
     "category": "Quick Use",
@@ -4006,11 +3921,7 @@
     "parts": [
       {
         "quantity": 9,
-        "name": "Fabric"
-      },
-      {
-        "quantity": 9,
-        "name": "Rubber Parts"
+        "name": "Fabric 9× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -4074,11 +3985,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Speaker Component"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Speaker Component 2× Wires"
       }
     ],
     "category": "Recyclable",
@@ -4138,11 +4045,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Metal Parts"
-      },
-      {
-        "quantity": 8,
-        "name": "Fabric"
+        "name": "Metal Parts 8× Fabric"
       }
     ],
     "category": "Recyclable",
@@ -4264,11 +4167,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 3× Rubber Parts"
       }
     ],
     "category": "Refined Material",
@@ -4302,7 +4201,7 @@
   {
     "name": "Emperor Beacon",
     "rarity": "Epic",
-    "value": 0,
+    "value": 1000,
     "description": "A beacon with a copy of the Emperor's identifier signal. Deploy in an open area to call in Harvester Payloads.",
     "parts": [
       {
@@ -4440,11 +4339,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Magnet"
-      },
-      {
-        "quantity": 2,
-        "name": "Processor"
+        "name": "Magnet 2× Processor"
       }
     ],
     "category": "Topside Material",
@@ -4479,6 +4374,24 @@
     "localImage": "Exodus_Technical_Handbook.png"
   },
   {
+    "name": "Expired Override Code",
+    "rarity": "Common",
+    "value": 100,
+    "description": "An expired override code. No longer works.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Key",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/7/7b/Icon_Coins.png",
+    "weight": "0.5",
+    "stackSize": "1",
+    "localImage": "Icon_Coins.png"
+  },
+  {
     "name": "Expired Pasta",
     "rarity": "Common",
     "value": 1000,
@@ -4508,11 +4421,7 @@
     "parts": [
       {
         "quantity": 4,
-        "name": "Fabric"
-      },
-      {
-        "quantity": 8,
-        "name": "Rubber Parts"
+        "name": "Fabric 8× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -4572,11 +4481,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 2,
-        "name": "Oil"
+        "name": "Sensors 2× Oil"
       }
     ],
     "category": "Quick Use",
@@ -4611,11 +4516,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mechanical Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -4632,11 +4533,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mod Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -4670,11 +4567,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Steel Spring"
+        "name": "Mechanical Components 1× Steel Spring"
       }
     ],
     "category": "Mods",
@@ -4691,11 +4584,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Steel Spring"
+        "name": "Mod Components 2× Steel Spring"
       }
     ],
     "category": "Mods",
@@ -4729,11 +4618,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Steel Spring"
+        "name": "Mechanical Components 1× Steel Spring"
       }
     ],
     "category": "Mods",
@@ -4750,11 +4635,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Steel Spring"
+        "name": "Mod Components 2× Steel Spring"
       }
     ],
     "category": "Mods",
@@ -4788,11 +4669,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Steel Spring"
+        "name": "Mechanical Components 1× Steel Spring"
       }
     ],
     "category": "Mods",
@@ -4809,11 +4686,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Steel Spring"
+        "name": "Mod Components 2× Steel Spring"
       }
     ],
     "category": "Mods",
@@ -4883,6 +4756,27 @@
     "weight": "0.3",
     "stackSize": "15",
     "localImage": "Familiar_Duck.png"
+  },
+  {
+    "name": "Fancy Plate",
+    "rarity": "Epic",
+    "value": 7000,
+    "description": "Careful not to shatter it.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Trinket",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/6/67/Fancy_Plate.png",
+    "canBeFoundIn": [
+      "Old World"
+    ],
+    "weight": "0.5",
+    "stackSize": "3",
+    "localImage": "Fancy_Plate.png"
   },
   {
     "name": "Fertilizer",
@@ -4957,11 +4851,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Crude Explosives"
+        "name": "ARC Alloy 1× Crude Explosives"
       }
     ],
     "category": "Recyclable",
@@ -5000,11 +4890,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 2,
-        "name": "Crude Explosives"
+        "name": "ARC Alloy 2× Crude Explosives"
       }
     ],
     "category": "Recyclable",
@@ -5043,11 +4929,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Canister"
-      },
-      {
-        "quantity": 1,
-        "name": "Fireball Burner"
+        "name": "Canister 1× Fireball Burner"
       }
     ],
     "category": "Quick Use",
@@ -5083,11 +4965,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Sensors"
+        "name": "Advanced Mechanical Components 1× Sensors"
       }
     ],
     "category": "Recyclable",
@@ -5113,10 +4991,10 @@
     ],
     "category": "Topside Material",
     "keepForQuestsWorkshop": [],
-    "image": "https://arcraiders.wiki/w/images/7/7b/Icon_Coins.png",
+    "image": "https://arcraiders.wiki/w/images/c/c6/Fluted_Rotor_Core.png",
     "weight": "0.5",
     "stackSize": "3",
-    "localImage": "Icon_Coins.png"
+    "localImage": "Fluted_Rotor_Core.png"
   },
   {
     "name": "Fossilized Lightning",
@@ -5147,11 +5025,7 @@
     "parts": [
       {
         "quantity": 6,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 6,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 6× Rubber Parts"
       }
     ],
     "category": "Augment",
@@ -5168,11 +5042,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Speaker Component"
+        "name": "Advanced Electrical Components 1× Speaker Component"
       }
     ],
     "category": "Recyclable",
@@ -5193,11 +5063,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 5,
-        "name": "Plastic Parts"
+        "name": "Electrical Components 5× Plastic Parts"
       }
     ],
     "category": "Recyclable",
@@ -5224,7 +5090,7 @@
     "category": "Research Item",
     "keepForQuestsWorkshop": [],
     "image": "https://arcraiders.wiki/w/images/3/3d/Frigate_Diagnostic_Node.png",
-    "weight": "1.0",
+    "weight": "0.5",
     "stackSize": "1",
     "localImage": "Frigate_Diagnostic_Node.png"
   },
@@ -5232,20 +5098,19 @@
     "name": "Frigate Inductor",
     "rarity": "Legendary",
     "value": 7000,
-    "description": "Can be used to upgrade the research station",
+    "description": "Can be used to upgrade the Research Station.",
     "parts": [
       {
         "quantity": 2,
-        "name": "Advanced ARC Powercell"
-      },
-      {
-        "quantity": 2,
-        "name": "ARC Circuitry"
+        "name": "Advanced ARC Powercell 2× ARC Circuitry"
       }
     ],
     "category": "Topside Material",
     "keepForQuestsWorkshop": [],
     "image": "https://arcraiders.wiki/w/images/2/22/Frigate_Inductor.png",
+    "canBeFoundIn": [
+      "ARC"
+    ],
     "weight": "0.5",
     "stackSize": "1",
     "localImage": "Frigate_Inductor.png"
@@ -5355,11 +5220,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Rubber Parts"
+        "name": "Chemicals 1× Rubber Parts"
       }
     ],
     "category": "Quick Use",
@@ -5377,11 +5238,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Rubber Parts"
+        "name": "Chemicals 1× Rubber Parts"
       }
     ],
     "category": "Quick Use",
@@ -5399,11 +5256,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Exodus Modules"
-      },
-      {
-        "quantity": 3,
-        "name": "Battery"
+        "name": "Exodus Modules 3× Battery"
       }
     ],
     "category": "Recyclable",
@@ -5442,11 +5295,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Exodus Modules"
-      },
-      {
-        "quantity": 6,
-        "name": "ARC Alloy"
+        "name": "Exodus Modules 6× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -5467,11 +5316,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "ARC Alloy"
+        "name": "Advanced Electrical Components 3× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -5492,11 +5337,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 3,
-        "name": "ARC Alloy"
+        "name": "Sensors 3× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -5538,11 +5379,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Electrical Components"
+        "name": "ARC Alloy 1× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -5563,11 +5400,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Cable Stripper"
-      },
-      {
-        "quantity": 1,
-        "name": "Rope"
+        "name": "Cable Stripper 1× Rope"
       }
     ],
     "category": "Quick Use",
@@ -5641,12 +5474,12 @@
   {
     "name": "Harmonica",
     "rarity": "Uncommon",
-    "value": 0,
+    "value": 1000,
     "description": "A playable harmonica used to attract ARC's attention, and impress other Raiders.",
     "parts": [
       {
-        "quantity": 1,
-        "name": "Cannot be recycled"
+        "quantity": 4,
+        "name": "Metal Parts"
       }
     ],
     "category": "Quick Use",
@@ -5667,11 +5500,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Speaker Component"
-      },
-      {
-        "quantity": 7,
-        "name": "Rubber Parts"
+        "name": "Speaker Component 7× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -5711,11 +5540,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Oil"
-      },
-      {
-        "quantity": 2,
-        "name": "Rubber Parts"
+        "name": "Oil 2× Rubber Parts"
       }
     ],
     "category": "Quick Use",
@@ -5755,11 +5580,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Voltage Converter"
-      },
-      {
-        "quantity": 2,
-        "name": "ARC Circuitry"
+        "name": "Voltage Converter 2× ARC Circuitry"
       }
     ],
     "category": "Shield",
@@ -5776,11 +5597,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Assorted Seeds"
-      },
-      {
-        "quantity": 5,
-        "name": "Fabric"
+        "name": "Assorted Seeds 5× Fabric"
       }
     ],
     "category": "Quick Use",
@@ -5798,11 +5615,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Duct Tape"
+        "name": "Mod Components 2× Duct Tape"
       }
     ],
     "category": "Mods",
@@ -5819,11 +5632,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Electrical Components"
+        "name": "ARC Alloy 1× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -5865,11 +5674,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Canister"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Canister 2× Wires"
       }
     ],
     "category": "Recyclable",
@@ -5932,11 +5737,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Battery"
-      },
-      {
-        "quantity": 7,
-        "name": "Chemicals"
+        "name": "Battery 7× Chemicals"
       }
     ],
     "category": "Recyclable",
@@ -5957,11 +5758,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Voltage Converter"
-      },
-      {
-        "quantity": 5,
-        "name": "Metal Parts"
+        "name": "Voltage Converter 5× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -5982,11 +5779,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Magnet"
-      },
-      {
-        "quantity": 4,
-        "name": "Metal Parts"
+        "name": "Magnet 4× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -6002,7 +5795,7 @@
   {
     "name": "Insulation Roll",
     "rarity": "Epic",
-    "value": 0,
+    "value": 3000,
     "description": "Can be recycled into crafting materials.",
     "parts": [
       {
@@ -6042,11 +5835,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Exodus Modules"
-      },
-      {
-        "quantity": 4,
-        "name": "Voltage Converter"
+        "name": "Exodus Modules 4× Voltage Converter"
       }
     ],
     "category": "Recyclable",
@@ -6067,11 +5856,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Battery"
-      },
-      {
-        "quantity": 2,
-        "name": "Plastic Parts"
+        "name": "Battery 2× Plastic Parts"
       }
     ],
     "category": "Quick Use",
@@ -6089,11 +5874,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Duct Tape"
+        "name": "Mod Components 2× Duct Tape"
       }
     ],
     "category": "Mods",
@@ -6110,11 +5891,7 @@
     "parts": [
       {
         "quantity": 16,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 3,
-        "name": "Crude Explosives"
+        "name": "Chemicals 3× Crude Explosives"
       }
     ],
     "category": "Recyclable",
@@ -6157,11 +5934,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Steel Spring"
+        "name": "Mechanical Components 2× Steel Spring"
       }
     ],
     "category": "Topside Material",
@@ -6201,11 +5974,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "ARC Alloy"
+        "name": "Advanced Mechanical Components 3× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -6265,11 +6034,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Plastic Parts"
+        "name": "Chemicals 1× Plastic Parts"
       }
     ],
     "category": "Quick Use",
@@ -6327,11 +6092,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Plastic Parts"
+        "name": "Chemicals 1× Plastic Parts"
       }
     ],
     "category": "Quick Use",
@@ -6366,11 +6127,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Duct Tape"
-      },
-      {
-        "quantity": 1,
-        "name": "Mod Components"
+        "name": "Duct Tape 1× Mod Components"
       }
     ],
     "category": "Mods",
@@ -6408,11 +6165,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 3× Rubber Parts"
       }
     ],
     "category": "Augment",
@@ -6429,11 +6182,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Magnet"
+        "name": "Electrical Components 1× Magnet"
       }
     ],
     "category": "Augment",
@@ -6450,11 +6199,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -6471,11 +6216,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -6492,11 +6233,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -6574,11 +6311,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "ARC Motion Core"
+        "name": "Advanced Mechanical Components 1× ARC Motion Core"
       }
     ],
     "category": "Refined Material",
@@ -6599,11 +6332,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Magnetic Accelerator"
-      },
-      {
-        "quantity": 1,
-        "name": "Steel Spring"
+        "name": "Magnetic Accelerator 1× Steel Spring"
       }
     ],
     "category": "Recyclable",
@@ -6617,6 +6346,27 @@
     "localImage": "Magnetron.png"
   },
   {
+    "name": "Mask Fragment",
+    "rarity": "Epic",
+    "value": 7000,
+    "description": "Half a face, cast in bronze.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Trinket",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/7/77/Mask_Fragment.png",
+    "canBeFoundIn": [
+      "Old World"
+    ],
+    "weight": "0.5",
+    "stackSize": "3",
+    "localImage": "Mask_Fragment.png"
+  },
+  {
     "name": "Matriarch Reactor",
     "rarity": "Legendary",
     "value": 11000,
@@ -6624,11 +6374,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Magnetic Accelerator"
-      },
-      {
-        "quantity": 1,
-        "name": "Power Rod"
+        "name": "Magnetic Accelerator 1× Power Rod"
       }
     ],
     "category": "Recyclable",
@@ -6649,11 +6395,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Rubber Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Metal Parts"
+        "name": "Rubber Parts 3× Metal Parts"
       }
     ],
     "category": "Refined Material",
@@ -6777,11 +6519,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "Magnet"
+        "name": "Advanced Mechanical Components 3× Magnet"
       }
     ],
     "category": "Recyclable",
@@ -6802,11 +6540,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Mechanical Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Canister"
+        "name": "Advanced Mechanical Components 2× Canister"
       }
     ],
     "category": "Recyclable",
@@ -6827,11 +6561,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 2,
-        "name": "Plastic Parts"
+        "name": "Sensors 2× Plastic Parts"
       }
     ],
     "category": "Recyclable",
@@ -6853,11 +6583,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Steel Spring"
+        "name": "Mechanical Components 1× Steel Spring"
       }
     ],
     "category": "Refined Material",
@@ -6899,11 +6625,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Oil"
+        "name": "Mechanical Components 2× Oil"
       }
     ],
     "category": "Recyclable",
@@ -6931,6 +6653,7 @@
     "keepForQuestsWorkshop": [],
     "image": "https://arcraiders.wiki/w/images/6/6e/Mountaineer%27s_Detector.png",
     "weight": "1.0",
+    "stackSize": "1",
     "localImage": "Mountaineer's_Detector.png"
   },
   {
@@ -7042,11 +6765,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mechanical Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -7063,11 +6782,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Mod Components 2× Wires"
       }
     ],
     "category": "Mods",
@@ -7165,11 +6880,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Duct Tape"
-      },
-      {
-        "quantity": 1,
-        "name": "Mod Components"
+        "name": "Duct Tape 1× Mod Components"
       }
     ],
     "category": "Mods",
@@ -7236,6 +6947,57 @@
     "localImage": "Pendola_Pass_Observatory_Key.png"
   },
   {
+    "name": "Pendola Pass Old Town Key",
+    "rarity": "Uncommon",
+    "value": 100,
+    "description": "Unlocks a door to an apartment in the Old Town on Pendola Pass.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Key",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/6/65/Pendola_Pass_Old_Town_Key.png",
+    "weight": "0.5",
+    "localImage": "Pendola_Pass_Old_Town_Key.png"
+  },
+  {
+    "name": "Pendola Pass Railyard Key",
+    "rarity": "Rare",
+    "value": 100,
+    "description": "Unlocks a door in the Controlled Receiving Facility on Pendola Pass.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Key",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/d/d6/Pendola_Pass_Railyard_Key.png",
+    "weight": "0.25",
+    "localImage": "Pendola_Pass_Railyard_Key.png"
+  },
+  {
+    "name": "Pendola Pass Train Station Key",
+    "rarity": "Rare",
+    "value": 100,
+    "description": "Unlocks a door in the Almatera Station on Pendola Pass.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Key",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/6/63/Pendola_Pass_Train_Station_Key.png",
+    "weight": "0.25",
+    "localImage": "Pendola_Pass_Train_Station_Key.png"
+  },
+  {
     "name": "Photoelectric Cloak",
     "rarity": "Epic",
     "value": 5000,
@@ -7243,11 +7005,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Speaker Component"
+        "name": "Advanced Electrical Components 1× Speaker Component"
       }
     ],
     "category": "Quick Use",
@@ -7321,6 +7079,27 @@
     "localImage": "Playing_Cards.png"
   },
   {
+    "name": "Pneumatic Actuator",
+    "rarity": "Epic",
+    "value": 5000,
+    "description": "Used to craft amplified weapons.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Topside Material",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/a/a8/Pneumatic_Actuator.png",
+    "canBeFoundIn": [
+      "ARC"
+    ],
+    "weight": "0.5",
+    "stackSize": "3",
+    "localImage": "Pneumatic_Actuator.png"
+  },
+  {
     "name": "Polluted Air Filter",
     "rarity": "Rare",
     "value": 1000,
@@ -7328,11 +7107,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Oil"
-      },
-      {
-        "quantity": 6,
-        "name": "Fabric"
+        "name": "Oil 6× Fabric"
       }
     ],
     "category": "Recyclable",
@@ -7353,11 +7128,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Crude Explosives"
+        "name": "ARC Alloy 1× Crude Explosives"
       }
     ],
     "category": "Recyclable",
@@ -7378,11 +7149,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Battery"
-      },
-      {
-        "quantity": 6,
-        "name": "Wires"
+        "name": "Battery 6× Wires"
       }
     ],
     "category": "Recyclable",
@@ -7418,6 +7185,27 @@
     "localImage": "Poster_Of_Natural_Wonders.png"
   },
   {
+    "name": "Potted Plant",
+    "rarity": "Uncommon",
+    "value": 1000,
+    "description": "A small but tenacious plant, growing happily in a pot.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Trinket",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/a/a1/Potted_Plant.png",
+    "canBeFoundIn": [
+      "Residential"
+    ],
+    "weight": "0.4",
+    "stackSize": "2",
+    "localImage": "Potted_Plant.png"
+  },
+  {
     "name": "Pottery",
     "rarity": "Uncommon",
     "value": 2000,
@@ -7447,11 +7235,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Battery"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Battery 2× Wires"
       }
     ],
     "category": "Recyclable",
@@ -7497,11 +7281,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "ARC Circuitry"
+        "name": "Advanced Electrical Components 1× ARC Circuitry"
       }
     ],
     "category": "Quick Use",
@@ -7519,11 +7299,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "ARC Circuitry"
+        "name": "Advanced Electrical Components 1× ARC Circuitry"
       }
     ],
     "category": "Refined Material",
@@ -7535,6 +7311,24 @@
     "weight": "1.0",
     "stackSize": "3",
     "localImage": "Power_Rod.png"
+  },
+  {
+    "name": "Pressure Regulator",
+    "rarity": "Epic",
+    "value": 5000,
+    "description": "Used to craft amplified weapons.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Topside Material",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/d/d2/Pressure_Regulator.png",
+    "weight": "0.5",
+    "stackSize": "3",
+    "localImage": "Pressure_Regulator.png"
   },
   {
     "name": "Prickly Pear",
@@ -7565,11 +7359,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Plastic Parts 1× Wires"
       }
     ],
     "category": "Topside Material",
@@ -7590,11 +7380,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Processor"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Processor 2× Wires"
       }
     ],
     "category": "Recyclable",
@@ -7606,6 +7392,24 @@
     "weight": "2.0",
     "stackSize": "3",
     "localImage": "Projector.png"
+  },
+  {
+    "name": "Propellant Valve Assembly",
+    "rarity": "Epic",
+    "value": 5000,
+    "description": "Used to craft amplified weapons.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Topside Material",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/6/62/Propellant_Valve_Assembly.png",
+    "weight": "0.5",
+    "stackSize": "3",
+    "localImage": "Propellant_Valve_Assembly.png"
   },
   {
     "name": "Pulse Mine",
@@ -7633,11 +7437,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Magnetic Accelerator"
-      },
-      {
-        "quantity": 1,
-        "name": "Power Rod"
+        "name": "Magnetic Accelerator 1× Power Rod"
       }
     ],
     "category": "Recyclable",
@@ -7680,11 +7480,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 2,
-        "name": "Speaker Component"
+        "name": "Sensors 2× Speaker Component"
       }
     ],
     "category": "Recyclable",
@@ -7705,11 +7501,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 1,
-        "name": "Speaker Component"
+        "name": "Sensors 1× Speaker Component"
       }
     ],
     "category": "Recyclable",
@@ -7761,6 +7553,24 @@
     "weight": "0.5",
     "stackSize": "5",
     "localImage": "Raider_Logbook.png"
+  },
+  {
+    "name": "Railway Lantern",
+    "rarity": "Rare",
+    "value": 3000,
+    "description": "Once kept trains from running into each other in the dark.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Trinket",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/8/85/Railway_Lantern.png",
+    "weight": "0.5",
+    "stackSize": "3",
+    "localImage": "Railway_Lantern.png"
   },
   {
     "name": "Recorder",
@@ -7832,11 +7642,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 7,
-        "name": "Plastic Parts"
+        "name": "Sensors 7× Plastic Parts"
       }
     ],
     "category": "Recyclable",
@@ -7857,11 +7663,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Rubber Parts"
+        "name": "Chemicals 1× Rubber Parts"
       }
     ],
     "category": "Quick Use",
@@ -7900,11 +7702,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Durable Cloth"
-      },
-      {
-        "quantity": 1,
-        "name": "Magnet"
+        "name": "Durable Cloth 1× Magnet"
       }
     ],
     "category": "Recyclable",
@@ -8088,6 +7886,24 @@
     "localImage": "Riven_Tides_Secure_Storage_Keycard.png"
   },
   {
+    "name": "Rock Salt",
+    "rarity": "Uncommon",
+    "value": 640,
+    "description": "Decorative, not dinner.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Trinket",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/b/b1/Rock_Salt.png",
+    "weight": "0.3",
+    "stackSize": "5",
+    "localImage": "Rock_Salt.png"
+  },
+  {
     "name": "Rocket Thruster",
     "rarity": "Rare",
     "value": 2000,
@@ -8095,11 +7911,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Synthesized Fuel"
-      },
-      {
-        "quantity": 6,
-        "name": "Metal Parts"
+        "name": "Synthesized Fuel 6× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -8120,11 +7932,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "ARC Alloy"
+        "name": "Advanced Electrical Components 3× ARC Alloy"
       }
     ],
     "category": "Recyclable",
@@ -8210,11 +8018,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Processor"
+        "name": "Electrical Components 2× Processor"
       }
     ],
     "category": "Recyclable",
@@ -8297,11 +8101,7 @@
     "parts": [
       {
         "quantity": 18,
-        "name": "Rubber Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Steel Spring"
+        "name": "Rubber Parts 3× Steel Spring"
       }
     ],
     "category": "Recyclable",
@@ -8322,11 +8122,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 2,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 2× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -8344,11 +8140,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Rubber Parts"
-      },
-      {
-        "quantity": 6,
-        "name": "Metal Parts"
+        "name": "Rubber Parts 6× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -8365,7 +8157,7 @@
     "name": "Ruined Emperor Beacon",
     "rarity": "Common",
     "value": 1000,
-    "description": "This Beacon has no longer any power to send a signial",
+    "description": "This beacon has no longer any power to send a signial.",
     "parts": [
       {
         "quantity": 1,
@@ -8429,11 +8221,7 @@
     "parts": [
       {
         "quantity": 10,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 6,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 6× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -8454,11 +8242,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Magnet"
-      },
-      {
-        "quantity": 5,
-        "name": "Fabric"
+        "name": "Magnet 5× Fabric"
       }
     ],
     "category": "Recyclable",
@@ -8501,11 +8285,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 4,
-        "name": "Metal Parts"
+        "name": "Mechanical Components 4× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -8526,11 +8306,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Antiseptic"
-      },
-      {
-        "quantity": 2,
-        "name": "Syringe"
+        "name": "Antiseptic 2× Syringe"
       }
     ],
     "category": "Recyclable",
@@ -8551,11 +8327,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Steel Spring"
-      },
-      {
-        "quantity": 8,
-        "name": "Metal Parts"
+        "name": "Steel Spring 8× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -8598,11 +8370,7 @@
     "parts": [
       {
         "quantity": 14,
-        "name": "Assorted Seeds"
-      },
-      {
-        "quantity": 2,
-        "name": "Electrical Components"
+        "name": "Assorted Seeds 2× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -8713,11 +8481,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Metal Parts"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Metal Parts 1× Wires"
       }
     ],
     "category": "Topside Material",
@@ -8739,11 +8503,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 2,
-        "name": "Mechanical Components"
+        "name": "ARC Alloy 2× Mechanical Components"
       }
     ],
     "category": "Recyclable",
@@ -8874,11 +8634,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mechanical Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -8895,11 +8651,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Mod Components 2× Wires"
       }
     ],
     "category": "Mods",
@@ -8916,11 +8668,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mod Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -8937,11 +8685,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Voltage Converter"
+        "name": "Electrical Components 1× Voltage Converter"
       }
     ],
     "category": "Quick Use",
@@ -8959,11 +8703,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Crude Explosives"
-      },
-      {
-        "quantity": 1,
-        "name": "Metal Parts"
+        "name": "Crude Explosives 1× Metal Parts"
       }
     ],
     "category": "Quick Use",
@@ -8981,11 +8721,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 2,
-        "name": "Mechanical Components"
+        "name": "ARC Alloy 2× Mechanical Components"
       }
     ],
     "category": "Recyclable",
@@ -9006,11 +8742,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Voltage Converter"
+        "name": "Electrical Components 2× Voltage Converter"
       }
     ],
     "category": "Recyclable",
@@ -9031,11 +8763,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Mechanical Components 1× Wires"
       }
     ],
     "category": "Mods",
@@ -9052,11 +8780,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Wires"
+        "name": "Mod Components 2× Wires"
       }
     ],
     "category": "Mods",
@@ -9073,11 +8797,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 3,
-        "name": "Wires"
+        "name": "Mod Components 3× Wires"
       }
     ],
     "category": "Mods",
@@ -9157,11 +8877,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Simple Gun Parts"
+        "name": "ARC Alloy 1× Simple Gun Parts"
       }
     ],
     "category": "Recyclable",
@@ -9200,11 +8916,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Canister"
-      },
-      {
-        "quantity": 2,
-        "name": "Chemicals"
+        "name": "Canister 2× Chemicals"
       }
     ],
     "category": "Quick Use",
@@ -9222,11 +8934,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Magnet"
+        "name": "Chemicals 1× Magnet"
       }
     ],
     "category": "Quick Use",
@@ -9244,11 +8952,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Power Rod"
-      },
-      {
-        "quantity": 3,
-        "name": "Rope"
+        "name": "Power Rod 3× Steel Cable"
       }
     ],
     "category": "Quick Use",
@@ -9266,11 +8970,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Electrical Components"
+        "name": "ARC Alloy 1× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -9381,11 +9081,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 3× Rubber Parts"
       }
     ],
     "category": "Topside Material",
@@ -9406,11 +9102,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Sensors"
+        "name": "Advanced Electrical Components 1× Sensors"
       }
     ],
     "category": "Recyclable",
@@ -9431,11 +9123,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Exodus Modules"
-      },
-      {
-        "quantity": 1,
-        "name": "Sensors"
+        "name": "Exodus Modules 1× Sensors"
       }
     ],
     "category": "Recyclable",
@@ -9456,11 +9144,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Electrical Components"
+        "name": "ARC Alloy 1× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -9481,11 +9165,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Durable Cloth"
-      },
-      {
-        "quantity": 2,
-        "name": "Steel Spring"
+        "name": "Durable Cloth 2× Steel Spring"
       }
     ],
     "category": "Recyclable",
@@ -9524,11 +9204,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Duct Tape"
-      },
-      {
-        "quantity": 1,
-        "name": "Mechanical Components"
+        "name": "Duct Tape 1× Mechanical Components"
       }
     ],
     "category": "Mods",
@@ -9545,11 +9221,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mod Components"
-      },
-      {
-        "quantity": 2,
-        "name": "Duct Tape"
+        "name": "Mod Components 2× Duct Tape"
       }
     ],
     "category": "Mods",
@@ -9721,11 +9393,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Antiseptic"
-      },
-      {
-        "quantity": 1,
-        "name": "Fabric"
+        "name": "Antiseptic 1× Fabric"
       }
     ],
     "category": "Quick Use",
@@ -9736,6 +9404,24 @@
     "localImage": "Sterilized_Bandage.png"
   },
   {
+    "name": "Storm Hut Override Code",
+    "rarity": "Rare",
+    "value": 0,
+    "description": "An emergency override code that opens locked Storm Huts.",
+    "parts": [
+      {
+        "quantity": 1,
+        "name": "Cannot be recycled"
+      }
+    ],
+    "category": "Key",
+    "keepForQuestsWorkshop": [],
+    "image": "https://arcraiders.wiki/w/images/7/7b/Icon_Coins.png",
+    "weight": "0.5",
+    "stackSize": "1",
+    "localImage": "Icon_Coins.png"
+  },
+  {
     "name": "Surge Coil",
     "rarity": "Rare",
     "value": 2100,
@@ -9743,11 +9429,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Sensors"
+        "name": "Electrical Components 1× Sensors"
       }
     ],
     "category": "Quick Use",
@@ -9783,11 +9465,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Mechanical Components"
+        "name": "ARC Alloy 1× Mechanical Components"
       }
     ],
     "category": "Recyclable",
@@ -9808,11 +9486,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Oil"
-      },
-      {
-        "quantity": 1,
-        "name": "Plastic Parts"
+        "name": "Oil 1× Plastic Parts"
       }
     ],
     "category": "Topside Material",
@@ -9833,11 +9507,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 3,
-        "name": "Plastic Parts"
+        "name": "Chemicals 3× Plastic Parts"
       }
     ],
     "category": "Topside Material",
@@ -9858,11 +9528,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Rubber Parts"
+        "name": "Plastic Parts 3× Rubber Parts"
       }
     ],
     "category": "Augment",
@@ -9879,11 +9545,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Magnet"
+        "name": "Electrical Components 1× Magnet"
       }
     ],
     "category": "Augment",
@@ -9900,11 +9562,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -9921,11 +9579,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -9942,11 +9596,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -9963,11 +9613,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Augment",
@@ -9984,11 +9630,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 1,
-        "name": "Sensors"
+        "name": "Plastic Parts 1× Sensors"
       }
     ],
     "category": "Quick Use",
@@ -10048,11 +9690,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Advanced Electrical Components 1× Processor"
       }
     ],
     "category": "Recyclable",
@@ -10091,11 +9729,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Cable Stripper"
-      },
-      {
-        "quantity": 1,
-        "name": "Rope"
+        "name": "Mechanical Components 1× Rope"
       }
     ],
     "category": "Quick Use",
@@ -10113,11 +9747,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Calculator"
-      },
-      {
-        "quantity": 2,
-        "name": "Electrical Components"
+        "name": "Calculator 2× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -10139,11 +9769,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Sensors"
-      },
-      {
-        "quantity": 7,
-        "name": "Rubber Parts"
+        "name": "Sensors 7× Rubber Parts"
       }
     ],
     "category": "Recyclable",
@@ -10164,11 +9790,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 2,
-        "name": "Chemicals"
+        "name": "ARC Alloy 2× Chemicals"
       }
     ],
     "category": "Recyclable",
@@ -10189,11 +9811,7 @@
     "parts": [
       {
         "quantity": 3,
-        "name": "Wires"
-      },
-      {
-        "quantity": 5,
-        "name": "Plastic Parts"
+        "name": "Wires 5× Plastic Parts"
       }
     ],
     "category": "Recyclable",
@@ -10294,11 +9912,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Chemicals"
-      },
-      {
-        "quantity": 1,
-        "name": "Processor"
+        "name": "Chemicals 1× Processor"
       }
     ],
     "category": "Quick Use",
@@ -10334,11 +9948,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Circuitry"
-      },
-      {
-        "quantity": 1,
-        "name": "ARC Motion Core"
+        "name": "ARC Circuitry 1× ARC Motion Core"
       }
     ],
     "category": "Recyclable",
@@ -10359,11 +9969,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Mechanical Components"
-      },
-      {
-        "quantity": 3,
-        "name": "Oil"
+        "name": "Mechanical Components 3× Oil"
       }
     ],
     "category": "Recyclable",
@@ -10402,11 +10008,7 @@
     "parts": [
       {
         "quantity": 4,
-        "name": "Metal Parts"
-      },
-      {
-        "quantity": 5,
-        "name": "Simple Gun Parts"
+        "name": "Metal Parts 5× Simple Gun Parts"
       }
     ],
     "category": "Recyclable",
@@ -10427,11 +10029,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Advanced Electrical Components"
-      },
-      {
-        "quantity": 2,
-        "name": "ARC Circuitry"
+        "name": "Advanced Electrical Components 2× ARC Circuitry"
       }
     ],
     "category": "Recyclable",
@@ -10510,11 +10108,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Duct Tape"
-      },
-      {
-        "quantity": 1,
-        "name": "Mechanical Components"
+        "name": "Duct Tape 1× Mechanical Components"
       }
     ],
     "category": "Mods",
@@ -10531,11 +10125,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Duct Tape"
-      },
-      {
-        "quantity": 2,
-        "name": "Mechanical Components"
+        "name": "Duct Tape 2× Mechanical Components"
       }
     ],
     "category": "Mods",
@@ -10592,11 +10182,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Syringe"
-      },
-      {
-        "quantity": 4,
-        "name": "Chemicals"
+        "name": "Syringe 4× Chemicals"
       }
     ],
     "category": "Quick Use",
@@ -10614,11 +10200,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Antiseptic"
-      },
-      {
-        "quantity": 1,
-        "name": "Canister"
+        "name": "Antiseptic 1× Canister"
       }
     ],
     "category": "Quick Use",
@@ -10657,11 +10239,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Rubber Parts"
-      },
-      {
-        "quantity": 1,
-        "name": "Wires"
+        "name": "Rubber Parts 1× Wires"
       }
     ],
     "category": "Topside Material",
@@ -10682,11 +10260,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Alloy"
-      },
-      {
-        "quantity": 1,
-        "name": "Electrical Components"
+        "name": "ARC Alloy 1× Electrical Components"
       }
     ],
     "category": "Recyclable",
@@ -10707,11 +10281,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Rubber Parts"
-      },
-      {
-        "quantity": 3,
-        "name": "Canister"
+        "name": "Rubber Parts 3× Canister"
       }
     ],
     "category": "Recyclable",
@@ -10732,11 +10302,7 @@
     "parts": [
       {
         "quantity": 2,
-        "name": "Oil"
-      },
-      {
-        "quantity": 4,
-        "name": "Metal Parts"
+        "name": "Oil 4× Metal Parts"
       }
     ],
     "category": "Recyclable",
@@ -10758,11 +10324,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "Plastic Parts"
-      },
-      {
-        "quantity": 5,
-        "name": "Fabric"
+        "name": "Plastic Parts 5× Fabric"
       }
     ],
     "category": "Quick Use",
@@ -10820,11 +10382,7 @@
     "parts": [
       {
         "quantity": 1,
-        "name": "ARC Motion Core"
-      },
-      {
-        "quantity": 1,
-        "name": "Explosive Compound"
+        "name": "ARC Motion Core 1× Explosive Compound"
       }
     ],
     "category": "Quick Use",
@@ -11138,6 +10696,10 @@
     "rarity": "Legendary",
     "category": "Trinket",
     "image": "https://arcraiders.wiki/w/images/a/af/Colorful_Shoes_Legendary.png",
+    "canBeFoundIn": [
+      "Old World",
+      "Residential"
+    ],
     "weight": "0.5",
     "stackSize": "1",
     "localImage": "Colorful_Shoes_Legendary.png"
@@ -11159,24 +10721,12 @@
     "localImage": "Broken_Compass.png"
   },
   {
-    "name": "Pendola Pass Old Town Key",
-    "description": "Unlocks a door to an apartment in the Old Town on Pendola Pass.",
+    "name": "Project Pathos Empathy Core",
+    "description": "A prototype android core said to instill empathy and self-determination in androids.",
     "rarity": "Common",
-    "category": "Key",
-    "weight": "0.5"
-  },
-  {
-    "name": "Pressure Regulator",
-    "description": "Used to craft amplified weapons.",
-    "rarity": "Epic",
-    "category": "Topside Material",
-    "parts": [
-      {
-        "quantity": 1,
-        "name": "Cannot be recycled"
-      }
-    ],
+    "category": "Quest Item",
+    "image": "https://arcraiders.wiki/w/images/c/cb/Official_Shutdown_Documentation.png",
     "weight": "0.5",
-    "stackSize": "3"
+    "localImage": "Official_Shutdown_Documentation.png"
   }
 ]

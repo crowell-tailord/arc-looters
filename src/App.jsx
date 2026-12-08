@@ -263,7 +263,7 @@ const LootTile = memo(function LootTile({
 				</svg>
 			</button>
 
-			<div className='relative w-full rounded-t-xl overflow-hidden flex flex-col'>
+			<div className='relative w-full overflow-hidden flex flex-col'>
 				<ProgressiveImage
 					src={'/assets/loot/' + item.localImage}
 					alt={
@@ -353,7 +353,7 @@ function DetailModal({ item, onClose, onReport }) {
 					×
 				</button>
 
-				<div className='w-full bg-gradient-to-b from-white/5 to-transparent pt-8 pb-4 px-6 flex justify-center items-center border-b border-white/5 relative'>
+				<div className='w-full pt-8 pb-4 px-6 flex justify-center items-center border-b border-white/5 relative'>
 					<ProgressiveImage
 						src={'/assets/loot/' + item.localImage}
 						alt={
@@ -386,7 +386,7 @@ function DetailModal({ item, onClose, onReport }) {
 						)}
 					</div>
 
-					<div className='w-full'>
+					<div className='w-full flex flex-col gap-3'>
 						{item.canBeFoundIn && item.canBeFoundIn.length > 0 && (
 							<div className='bg-white/5 border border-white/5 p-3 rounded-xl flex flex-col gap-2'>
 								<span className='text-[10px] text-muted-foreground uppercase tracking-wider font-bold'>
@@ -483,7 +483,7 @@ function DetailModal({ item, onClose, onReport }) {
 						</div>
 					</div>
 
-					<div className='w-full flex justify-end pt-2 border-t border-white/5 mt-1'>
+					<div className='w-full flex justify-end pt-2 mt-1'>
 						<button
 							type='button'
 							className='ghost-button text-xs py-1.5 px-3'
@@ -837,13 +837,13 @@ export default function App() {
 			<header className='hero'>
 				<h1>ARC LOOTER</h1>
 				{/* <LogoWordmark /> */}
-				<h3>Frozen Trail update!</h3>
+				<h3>Flickering Flames 2.9</h3>
 				<p>
 					Raider's looting handguide. Browse loot, peek at recycle parts, and
 					compare sell value.
 				</p>
 			</header>
-			<section className='search-bar flex flex-col'>
+			<section className='search-bar flex flex-col z-50'>
 				<div className='search-row'>
 					<input
 						value={query}
@@ -954,7 +954,7 @@ export default function App() {
 				<div className='rarity-filters' aria-label='Filter loot by rarity'>
 					<button
 						type='button'
-						className={`rarity-filter-button ${
+						className={`rarity-filter-button rounded-sm ${
 							!activeRarity ? 'active' : ''
 						} rarity-label`}
 						onClick={() => handleRarityClick('')}
@@ -968,7 +968,7 @@ export default function App() {
 							<button
 								key={rarity}
 								type='button'
-								className={`rarity-filter-button ${
+								className={`rarity-filter-button rounded-sm ${
 									activeRarity === rarity ? 'active' : ''
 								} rarity-label`}
 								style={{ backgroundColor: palette.background }}
